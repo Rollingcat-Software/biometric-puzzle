@@ -8,7 +8,7 @@ unpredictable live challenge.
 
 ## Status
 
-This repository currently contains the design document and the MIT license only.
+This repository currently contains this README and the MIT license only.
 
 ## Architecture
 
