@@ -33,15 +33,15 @@ evaluation harness are planned.
 
 The production implementation currently ships inside the public FIVUCSAS repositories:
 
-- [`web-app`](https://github.com/Rollingcat-Software/web-app) — client challenge
+- [`web-app`](https://github.com/Rollingcat-Software/web-app) - client challenge
   library, MediaPipe FaceLandmarker / HandLandmarker scoring, and capture UI under
   `src/features/biometric-puzzles/`.
-- [`biometric-processor`](https://github.com/Rollingcat-Software/biometric-processor) —
+- [`biometric-processor`](https://github.com/Rollingcat-Software/biometric-processor) -
   authoritative re-scoring (`active_gesture_liveness_manager.py`), confidence and
   duration floors, anti-replay checks.
-- [`practice-and-test`](https://github.com/Rollingcat-Software/practice-and-test) —
+- [`practice-and-test`](https://github.com/Rollingcat-Software/practice-and-test) -
   archived prototype lineage under `GestureAnalysis/`.
 
 ## License
 
-MIT — see [`LICENSE`](LICENSE).
+MIT - see [`LICENSE`](LICENSE).
